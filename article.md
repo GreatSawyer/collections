@@ -17,3 +17,5 @@ https://github.com/mjmirza/app-store-compliance
 https://github.com/Ebony-Vinyl/dsh-our-free-model
 
 ****https://github.com/yetone/magpie/blob/main/README.zh-CN.md
+
+https://github.com/tradermonty/claude-trading-skills
