@@ -7,3 +7,5 @@
 [有人靠 API 中转站赚了上亿？我花 2 块钱做了一个。。 - 程序员鱼皮 - 博客园](https://www.cnblogs.com/yupi/p/20007501)
 
 [https://agent.csdn.net/6a56f9bf10ee7a33f28d998c.html](https://agent.csdn.net/6a56f9bf10ee7a33f28d998c.html)
+
+https://github.com/mvanhorn/last30days-skill/blob/main/README.zh-CN.md
